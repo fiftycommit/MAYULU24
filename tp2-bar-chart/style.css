@@ -1,0 +1,58 @@
+:root {
+  --bg: #f7f7f5;
+  --card: #ffffff;
+  --text: #1d1d1f;
+  --muted: #5f6368;
+  --bar: #2a6fb0;
+  --bar-hover: #e07b24;
+  --grid: #e3e3e3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 24px 16px;
+  background: var(--card);
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+h1 { font-size: 1.5rem; margin: 0 0 4px; text-align: center; }
+.subtitle { margin: 0 0 16px; text-align: center; color: var(--muted); font-size: 0.95rem; }
+.source { color: var(--muted); font-size: 0.8rem; margin: 8px 0 0; }
+.source a { color: inherit; }
+
+#chart svg { display: block; width: 100%; height: auto; }
+
+.bar { fill: var(--bar); }
+.bar:hover, .bar.active { fill: var(--bar-hover); }
+
+.axis text { font-size: 13px; fill: var(--text); }
+.axis path, .axis line { stroke: #888; }
+.grid line { stroke: var(--grid); }
+.grid path { display: none; }
+.axis-label { font-size: 13px; fill: var(--muted); }
+
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  padding: 8px 10px;
+  background: rgba(29, 29, 31, 0.92);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  white-space: nowrap;
+  transition: opacity 0.1s;
+}
+#tooltip strong { font-size: 1rem; }

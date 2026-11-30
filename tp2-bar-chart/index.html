@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIB des États-Unis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1 id="title">Produit intérieur brut des États-Unis, 1947–2015</h1>
+    <p class="subtitle">Trimestriel, en milliards de dollars courants (taux annuel, corrigé des variations saisonnières)</p>
+    <div id="chart"></div>
+    <p class="source">
+      Source : Federal Reserve Economic Data (FRED) — série GDP, via
+      <a href="https://github.com/freeCodeCamp/ProjectReferenceData/blob/master/GDP-data.json">freeCodeCamp</a>.
+      Méthodologie : <a href="https://www.bea.gov/national/pdf/nipaguid.pdf">BEA, guide NIPA</a>.
+    </p>
+  </main>
+  <div id="tooltip" role="tooltip"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="script.js"></script>
+  <!-- Suite de tests freeCodeCamp (menu en haut à gauche) -->
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
